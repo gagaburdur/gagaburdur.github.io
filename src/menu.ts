@@ -109,7 +109,7 @@ export const menu: MenuCategory[] = [
         name: "FANTAZİ BURGER",
         description:
           "Uzun Pişmiş Dana Eti, Köfte, Peynir Sos, Roka, Patates Kızartması, Dip Sos",
-        price: 430,
+        price: 500,
         allergens: a({ gluten: true, susam: true, yumurta: true, sut: true }),
       },
     ],
