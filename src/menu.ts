@@ -61,7 +61,7 @@ export const menu: MenuCategory[] = [
       {
         name: "HAMBURGER",
         description:
-          "Burger Sos, Marul, Alman Turşusu, Soğan Turşusu, Domates, Köfte, Patates Kızartması, Dip Sos",
+          "130gr Köfte, Marul, Domates, Alman Turşusu, Burger Sos, Patates Kızartması, Dip Sos",
         price: 360,
         allergens: a({
           gluten: true,
@@ -73,7 +73,7 @@ export const menu: MenuCategory[] = [
       {
         name: "CHEESEBURGER",
         description:
-          "Karamelize Soğan, Turşu, Köfte, Cheddar, Burger Sos, Patates Kızartması, Dip Sos",
+          "130gr Köfte, Marul, Domates, Alman Turşusu, Burger Sos, Cheddar, Patates Kızartması, Dip Sos",
         price: 370,
         allergens: a({
           gluten: true,
@@ -87,7 +87,7 @@ export const menu: MenuCategory[] = [
       {
         name: "SUPERBURGER",
         description:
-          "Karamelize Soğan, Karamelize Mantar, Turşu, Köfte, Cheddar, Burger Sos, Patates Kızartması, Dip Sos",
+          "130gr Köfte, Marul, Domates, Alman Turşusu, Karamelize Soğan, Karamelize Mantar, Burger Sos, Cheddar, Patates Kızartması, Dip Sos",
         price: 380,
         allergens: a({
           gluten: true,
@@ -101,25 +101,54 @@ export const menu: MenuCategory[] = [
       {
         name: "NEW MEXICO BURGER",
         description:
-          "Köz Kapyalı Acı Sos, Jalapeño Relish, Marul, Domates, Köfte, Acı Mayonez, Patates Kızartması, Dip Sos",
+          "130gr Köfte, Köz Kapya Sos, Jalapeño, Marul, Domates, Acı Mayonez, Patates Kızartması, Dip Sos",
         price: 390,
         allergens: a({ gluten: true, susam: true, yumurta: true }),
       },
       {
+        name: "DANA FÜME BURGER",
+        description:
+          "130gr Köfte, Marul, Domates, Alman Turşusu, Dana Füme Eti, Cheddar, Burger Sos, Patates Kızartması, Dip Sos",
+        price: 400,
+        allergens: a({
+          gluten: true,
+          susam: true,
+          yumurta: true,
+          hardal: true,
+          sut: true,
+          soya: true,
+        }),
+      },
+      {
+        name: "HAWAII BURGER",
+        description:
+          "130gr Köfte, Marul, Alman Turşusu, Köz Soğan, Ananas, Cheddar, Mayonez, Teriyaki Sos, Patates Kızartması, Dip Sos",
+        price: 400,
+        allergens: a({
+          gluten: true,
+          susam: true,
+          yumurta: true,
+          sut: true,
+          soya: true,
+        }),
+      },
+      {
         name: "FANTAZİ BURGER",
         description:
-          "Uzun Pişmiş Dana Eti, Köfte, Peynir Sos, Roka, Patates Kızartması, Dip Sos",
+          "130gr Köfte, Uzun Pişmiş Dana Eti, Peynir Sos, Roka, Patates Kızartması, Dip Sos",
         price: 500,
         allergens: a({ gluten: true, susam: true, yumurta: true, sut: true }),
       },
     ],
     extras: [
       { name: "EKSTRA KÖFTE", price: 160 },
-      { name: "PASTIRMA", price: 40 },
+      { name: "DANA FÜME", price: 40 },
       { name: "MANTAR", price: 30 },
       { name: "SOĞAN", price: 30 },
       { name: "ANANAS", price: 30 },
       { name: "YUMURTA", price: 30 },
+      { name: "SOĞAN TURŞUSU", price: 30 },
+      { name: "JALAPEÑO", price: 30 },
       { name: "CHEDDAR", price: 20 },
     ],
   },
@@ -127,39 +156,55 @@ export const menu: MenuCategory[] = [
     category: "TAVUK BURGERLER",
     items: [
       {
-        name: "CRISPY CHICKEN",
+        name: "CHEESE CHICKEN",
         description:
-          "Kızarmış Tavuk, Turşu, Coleslaw, Ballı Hardal, Patates Kızartması, Dip Sos",
-        price: 310,
+          "Izgara Fileto Tavuk, Cheddar, Marul, Domates, Alman Turşusu, Burger Sos, Patates Kızartması, Dip Sos",
+        price: 260,
         allergens: a({ gluten: true, susam: true, yumurta: true, sut: true }),
       },
       {
         name: "NEW MEXICO CHICKEN",
         description:
-          "Köz Kapyalı Acı Sos, Jalapeño Relish, Kızarmış Tavuk, Acı Mayonez, Coleslaw, Patates Kızartması, Dip Sos",
-        price: 310,
+          "Izgara Fileto Tavuk, Köz Kapya Sos, Jalapeño, Marul, Domates, Acı Mayonez, Patates Kızartması, Dip Sos",
+        price: 280,
         allergens: a({ gluten: true, susam: true, yumurta: true }),
-      },
-      {
-        name: "CHEESE CHICKEN",
-        description:
-          "Burger Sos, Marul, Turşu, Domates, Tavuk Fileto, Cheddar Peyniri, Patates Kızartması, Dip Sos",
-        price: 260,
-        allergens: a({ gluten: true, susam: true, yumurta: true, sut: true }),
       },
       {
         name: "SUPER CHICKEN",
         description:
-          "Karamelize Soğan, Karamelize Mantar, Turşu, Tavuk Fileto, Cheddar Peyniri, Burger Sos, Patates Kızartması, Dip Sos",
+          "Izgara Fileto Tavuk, Domates, Marul, Alman Turşusu, Karamelize Soğan, Karamelize Mantar, Cheddar, Burger Sos, Patates Kızartması, Dip Sos",
         price: 280,
+        allergens: a({ gluten: true, susam: true, yumurta: true, sut: true }),
+      },
+      {
+        name: "CHICKEN HAWAII",
+        description:
+          "Izgara Fileto Tavuk, Marul, Alman Turşusu, Köz Soğan, Ananas, Cheddar, Mayonez, Teriyaki Sos, Patates Kızartması, Dip Sos",
+        price: 300,
+        allergens: a({
+          gluten: true,
+          susam: true,
+          yumurta: true,
+          sut: true,
+          soya: true,
+        }),
+      },
+      {
+        name: "CRISPY CHICKEN",
+        description:
+          "Kızarmış Tavuk, Alman Turşusu, Coleslaw, Ballı Hardal, Cheddar, Patates Kızartması, Dip Sos",
+        price: 310,
         allergens: a({ gluten: true, susam: true, yumurta: true, sut: true }),
       },
     ],
     extras: [
-      { name: "PASTIRMA", price: 40 },
+      { name: "IZGARA TAVUK", price: 160 },
+      { name: "DANA FÜME", price: 40 },
       { name: "MANTAR", price: 30 },
       { name: "SOĞAN", price: 30 },
       { name: "ANANAS", price: 30 },
+      { name: "SOĞAN TURŞUSU", price: 30 },
+      { name: "JALAPEÑO", price: 30 },
       { name: "CHEDDAR", price: 20 },
     ],
     icon: "burger"
@@ -168,29 +213,40 @@ export const menu: MenuCategory[] = [
     category: "SANDVİÇ",
     items: [
       {
+        name: "HİNDİ FÜME SANDVİÇ",
+        description:
+          "Hindi Füme, Marul, Domates, Turşu, Kaşar Peyniri, Ranch, Patates Kızartması, Dip Sos",
+        price: 230,
+        allergens: a({ gluten: true, susam: true, yumurta: true, sut: true }),
+      },
+      {
         name: "TON BALIKLI SANDVİÇ",
-        description: "Ton Balığı, Mısır, Özel Sos",
+        description:
+          "Ton Balığı, Mısır, Turşu, Marul, Soğan Turşusu, Özel Sos, Patates Kızartması, Dip Sos",
         price: 280,
-        allergens: a({ gluten: true, susam: true, yumurta: true }),
+        allergens: a({ gluten: true, susam: true, yumurta: true, balik: true }),
       },
       {
         name: "PESTO TAVUK SANDVİÇ",
-        description: "Pesto Sos, Mozarella, Roka, Tavuk Fileto, Kuru Domates",
+        description:
+          "Izgara Fileto Tavuk, Marul, Domates, Turşu, Kaşar Peyniri, Pesto, Sriracha, Patates Kızartması, Dip Sos",
         price: 280,
         allergens: a({
           gluten: true,
           susam: true,
           yumurta: true,
+          sut: true,
           kuruyemis: true,
           yerfistigi: true,
         }),
       },
       {
-        name: "HİNDİ FÜME SANDVİÇ",
-        description: "Hindi Füme, Kaşar, Domates, Turşu, Roka, Mayonez",
-        price: 230,
-        allergens: a({ gluten: true, susam: true, yumurta: true }),
-      }
+        name: "DANA FÜME SANDVİÇ",
+        description:
+          "Dana Füme, Marul, Domates, Turşu, Kaşar Peyniri, Ranch, Patates Kızartması, Dip Sos",
+        price: 300,
+        allergens: a({ gluten: true, susam: true, yumurta: true, sut: true }),
+      },
     ],
     icon: "loaf"
   },
@@ -198,28 +254,29 @@ export const menu: MenuCategory[] = [
     category: "SALATA",
     items: [
       {
-        name: "KİNOA KARİDES TABULE",
-        description: "Kinoalı Tabule, Taze Yeşillikler, Karides",
-        price: 290,
-        allergens: a({ gluten: true, kabuklu: true }),
-      },
-      {
         name: "TAVUK SALATA",
         description:
-          "Mevsim Yeşillikleri, Siyah Zeytin, Mısır Taneleri, Salatalık, Çeri Domates, Havuç, Kruton, Sezar Sos ve Izgara Tavuk",
+          "Mevsim Yeşillikleri, Siyah Zeytin, Mısır, Salatalık, Çeri Domates, Havuç, Kruton, Sezar Sos, Izgara Tavuk Fileto",
         price: 280,
         allergens: a({ gluten: true, yumurta: true, sut: true }),
       },
       {
         name: "SEZAR SALATA",
-        description: "Izgara Tavuk, Göbek Marul, Kruton, Sezar Sos",
+        description: "Izgara Fileto Tavuk, Göbek Marul, Kruton, Sezar Sos",
         price: 280,
         allergens: a({ gluten: true, yumurta: true, sut: true }),
       },
       {
+        name: "TON BALIKLI SALATA",
+        description:
+          "Mevsim Yeşillikleri, Siyah Zeytin, Mısır, Salatalık, Çeri Domates, Havuç, Kruton, Salata Sos, Ton Balığı",
+        price: 280,
+        allergens: a({ gluten: true, balik: true }),
+      },
+      {
         name: "PANCAR SALATA",
         description:
-          "Fırınlanmış Pancar, Portakal, Mevsim Yeşilliği, Karamelize Ceviz, Tahin Portakal Vinegret",
+          "Fırınlanmış Pancar, Portakal, Mevsim Yeşillikleri, Karamelize Ceviz, Tahin",
         price: 300,
         allergens: a({ yemis: true, susam: true }),
       },
@@ -230,31 +287,35 @@ export const menu: MenuCategory[] = [
     category: "MAKARNA",
     items: [
       {
-        name: "PENNE BOLOGNESE",
-        description: "Ev Yapımı Ragu, Tulum Peyniri, Kaşar Peyniri",
-        price: 360,
-        allergens: a({ gluten: true, kereviz: true, sut: true }),
-      },
-      {
-        name: "PENNE ALFREDO",
-        description:
-          "Mantar (Kestane ve İstiridye), Peynir, Tavuk, Krema",
-        price: 320,
-        allergens: a({ gluten: true, sut: true }),
-      },
-      {
         name: "PENNE NAPOLITEN",
-        description:
-          "Napoliten Sos, Tulum Peyniri, Çeri Domates",
+        description: "Napoliten Sos, Tulum Peyniri, Çeri Domates",
         price: 270,
         allergens: a({ gluten: true, sut: true }),
       },
       {
         name: "PENNE ARABIATTA",
         description:
-          "Arabiatta Sos, Dilim Zeytin, Jalapeño Turşusu, Çeri Domates, Tulum Peyniri",
+          "Arabiatta Sos, Siyah Zeytin, Jalapeño, Çeri Domates, Tulum Peyniri",
         price: 270,
         allergens: a({ gluten: true, sut: true }),
+      },
+      {
+        name: "PENNE ALFREDO",
+        description: "120gr Kuşbaşı Tavuk, Krema, Kültür Mantarı, Tulum Peyniri",
+        price: 320,
+        allergens: a({ gluten: true, sut: true }),
+      },
+      {
+        name: "PENNE TUNA",
+        description: "Ton Balığı, Krema, Mısır, Tulum Peyniri",
+        price: 320,
+        allergens: a({ gluten: true, sut: true, balik: true }),
+      },
+      {
+        name: "PENNE BOLOGNESE",
+        description: "Ev Yapımı Ragu, Tulum Peyniri",
+        price: 360,
+        allergens: a({ gluten: true, kereviz: true, sut: true }),
       },
     ],
     icon: "pan"
@@ -263,61 +324,76 @@ export const menu: MenuCategory[] = [
     category: "TAVALAR VE WRAPLER",
     items: [
       {
+        name: "TAVUK WRAP",
+        description:
+          "120gr Kuşbaşı Tavuk, Krema, Renkli Biberler, Domates, Kaşar Peyniri, Patates Kızartması, Dip Sos",
+        price: 310,
+        allergens: a({ gluten: true, sut: true }),
+      },
+      {
+        name: "IZGARA TAVUK",
+        description: "200gr Izgara Tavuk Fileto, Patates Kızartması, Salata",
+        price: 310,
+        allergens: noAllergens,
+      },
+      {
         name: "KREMALI MANTARLI TAVUK",
         description:
-          "200gr Tavuk, Mantar, Kekik, Biberiye, Patates Kızartması ve Yeşillik ile Servis Edilir",
+          "200gr Kuşbaşı Tavuk, Mantar, Krema, Patates Kızartması, Salata",
         price: 340,
         allergens: a({ sut: true }),
       },
       {
         name: "KÖRİ SOSLU TAVUK",
         description:
-          "200gr Tavuk, Mantar, Renkli Biber, Köri Sosu, Patates Kızartması ve Yeşillik ile Servis Edilir",
+          "200gr Kuşbaşı Tavuk, Mantar, Renkli Biberler, Krema, Köri, Patates Kızartması, Salata",
         price: 340,
         allergens: a({ sut: true }),
       },
       {
         name: "SOYA SOSLU TAVUK",
         description:
-          "200gr Tavuk, Mantar, Renkli Biber, Soya Sosu, Patates Kızartması ve Yeşillik ile Servis Edilir",
+          "200gr Kuşbaşı Tavuk, Mantar, Renkli Biberler, Soya Sosu, Patates Kızartması, Salata",
         price: 340,
         allergens: a({ soya: true, gluten: true }),
       },
       {
-        name: "TAVUK WRAP",
-        description: "Izgara, Krema, Renkli Biberler, Domates, Kaşar Peyniri, Patates Kızartması, Dip Sos",
-        price: 310,
-        allergens: a({ gluten: true, sut: true }),
-      }
-    ],
-    icon: "mustache"
-  },
-  {
-    category: "ANA YEMEK",
-    items: [
-      {
-        name: "SUPREME TAVUK",
-        description: "Fırında Tavuk, Supreme Sos, Fırınlanmış Sebzeler",
-        price: 550,
-        allergens: a({ sut: true }),
+        name: "MEXICO TAVUK",
+        description:
+          "200gr Kuşbaşı Tavuk, Jalapeño, Siyah Zeytin, Mantar, Domates Sos, Patates Kızartması, Salata",
+        price: 340,
+        allergens: noAllergens,
       },
     ],
-    icon: "knife"
+    icon: "mustache"
   },
   {
     category: "TOSTLAR",
     items: [
       {
+        name: "DOMATESLİ KAŞARLI TOST",
+        description: "Domates, Kaşar Peyniri, Kekik, Patates Kızartması, Dip Sos",
+        price: 250,
+        allergens: a({ gluten: true, sut: true }),
+      },
+      {
         name: "PEYNİR SEVEN TOST",
         description:
-          "Cheddar, Ezine, Kaşar Peyniri, Kızarmış Kabak, Domates Kurusu, Patates Kızartması, Dip Sos",
+          "Cheddar, Ezine Peyniri, Kaşar Peyniri, Kızarmış Kabak, Domates Kurusu, Patates Kızartması, Dip Sos",
         price: 270,
+        allergens: a({ gluten: true, sut: true }),
+      },
+      {
+        name: "KARIŞIK TOST",
+        description:
+          "Dana Sucuk, Kaşar Peyniri, Salça, Patates Kızartması, Dip Sos",
+        price: 300,
         allergens: a({ gluten: true, sut: true }),
       },
       {
         name: "KAVURMALI TOST",
         description:
-          "Kavurma, Biber, Salça, Kaşar, Patates Kızartması, Dip Sos",
+          "Kavurma, Renkli Biberler, Salça, Kaşar Peyniri, Patates Kızartması, Dip Sos",
         price: 390,
         allergens: a({ gluten: true, sut: true }),
       },
@@ -394,6 +470,24 @@ export const menu: MenuCategory[] = [
     icon: "seaweed"
   },
   {
+    category: "APERATİFLER",
+    items: [
+      {
+        name: "PATATES KIZARTMASI",
+        description: "",
+        price: 160,
+        allergens: noAllergens,
+      },
+      {
+        name: "SİGARA BÖREĞİ TABAĞI",
+        description: "Patates Kızartması, 6 Adet Sigara Böreği, Dip Sos",
+        price: 200,
+        allergens: a({ gluten: true, sut: true }),
+      },
+    ],
+    icon: "fries"
+  },
+  {
     category: "TATLILAR",
     items: [
       {
@@ -402,14 +496,20 @@ export const menu: MenuCategory[] = [
         price: 250,
         allergens: a({ gluten: true, sut: true }),
       },
-      {
-        name: "DONDURMA CHOUX",
-        description: "Vanilyalı Dondurma, Tahin, Karamelize Ceviz, Choux",
-        price: 250,
-        allergens: a({ gluten: true, sut: true }),
-      },
     ],
     icon: "cream"
+  },
+  {
+    category: "TAZE MEYVE SULARI",
+    items: [
+      {
+        name: "PORTAKAL SUYU",
+        description: "Taze Sıkılmış Portakal Suyu",
+        price: 150,
+        allergens: noAllergens,
+      },
+    ],
+    icon: "cocktail"
   },
   {
     category: "SICAK İÇECEKLER",
@@ -465,13 +565,13 @@ export const menu: MenuCategory[] = [
       {
         name: "ÇAY",
         description: "",
-        price: 30,
+        price: 40,
         allergens: noAllergens,
       },
       {
         name: "FİNCAN ÇAY",
         description: "",
-        price: 50,
+        price: 60,
         allergens: noAllergens,
       },
       {
