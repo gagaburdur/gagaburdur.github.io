@@ -106,6 +106,19 @@ export const menu: MenuCategory[] = [
         allergens: a({ gluten: true, susam: true, yumurta: true }),
       },
       {
+        name: "HAWAII BURGER",
+        description:
+          "130gr Köfte, Marul, Alman Turşusu, Köz Soğan, Ananas, Cheddar, Mayonez, Teriyaki Sos, Patates Kızartması, Dip Sos",
+        price: 400,
+        allergens: a({
+          gluten: true,
+          susam: true,
+          yumurta: true,
+          sut: true,
+          soya: true,
+        }),
+      },
+      {
         name: "DANA FÜME BURGER",
         description:
           "130gr Köfte, Marul, Domates, Alman Turşusu, Dana Füme Eti, Cheddar, Burger Sos, Patates Kızartması, Dip Sos",
@@ -115,19 +128,6 @@ export const menu: MenuCategory[] = [
           susam: true,
           yumurta: true,
           hardal: true,
-          sut: true,
-          soya: true,
-        }),
-      },
-      {
-        name: "HAWAII BURGER",
-        description:
-          "130gr Köfte, Marul, Alman Turşusu, Köz Soğan, Ananas, Cheddar, Mayonez, Teriyaki Sos, Patates Kızartması, Dip Sos",
-        price: 400,
-        allergens: a({
-          gluten: true,
-          susam: true,
-          yumurta: true,
           sut: true,
           soya: true,
         }),
