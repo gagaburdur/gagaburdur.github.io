@@ -109,7 +109,7 @@ export const menu: MenuCategory[] = [
         name: "DANA FÜME BURGER",
         description:
           "130gr Köfte, Marul, Domates, Alman Turşusu, Dana Füme Eti, Cheddar, Burger Sos, Patates Kızartması, Dip Sos",
-        price: 400,
+        price: 410,
         allergens: a({
           gluten: true,
           susam: true,
@@ -244,7 +244,7 @@ export const menu: MenuCategory[] = [
         name: "DANA FÜME SANDVİÇ",
         description:
           "Dana Füme, Marul, Domates, Turşu, Kaşar Peyniri, Ranch, Patates Kızartması, Dip Sos",
-        price: 300,
+        price: 390,
         allergens: a({ gluten: true, susam: true, yumurta: true, sut: true }),
       },
     ],
